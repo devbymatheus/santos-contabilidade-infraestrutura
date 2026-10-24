@@ -1,38 +1,50 @@
 # Projeto em Infraestrutura Computacional — Santos Contabilidade
 
-Projeto de infraestrutura da **Santos Contabilidade**, escritório de contabilidade fictício, com **60 funcionários** distribuídos em um **prédio único de 4 andares**. Arquitetura de Computadores, Sistemas Operacionais, Redes e IoT foram projetados para o mesmo cenário e usam os mesmos números.
+Projeto individual da disciplina de Infraestrutura Computacional (semestre 2026/2). Planejei a infraestrutura de uma empresa fictícia, a **Santos Contabilidade**: computadores, sistemas operacionais, rede e um protótipo de IoT, todos usando os mesmos números.
 
-> Este README é o índice do projeto. Comece por `empresa/numeros-oficiais.md` para ver as quantidades usadas em todas as disciplinas.
+> **[Escolhi um escritorio de contabilidade por ter sido parte da minha primeira experiencia de trabalho.]**
 
-## Mapa das pastas
+## A empresa
 
-| Pasta | Disciplina | Conteúdo principal |
+Escritório de contabilidade com **60 funcionários** em um **prédio de 4 andares**, atendendo empresas clientes com escrituração contábil e fiscal, folha de pagamento e abertura de empresas. Funciona de segunda a sexta, das 8h às 18h.
+
+| Andar | Setores | Pessoas |
 |---|---|---|
-| `empresa/` | Base do projeto | Descrição da empresa, setores, números oficiais |
-| `arquitetura/` | Arquitetura de Computadores | Levantamento, perfis, compatibilidade, servidores/RAID/energia, orçamento, comparação |
-| `sistemas-operacionais/` | Sistemas Operacionais | Matriz de sistemas, serviços, usuários/grupos/permissões, operação e segurança |
-| `redes/` | Redes de Computadores | Plantas, topologia, VLANs, IPv4, equipamentos, orçamento |
-| `iot/` | Internet das Coisas | Monitor de temperatura da sala de servidores (Tinkercad), código, testes |
-| `evidencias/` | Transversal | Capturas e conferências entre as disciplinas |
-| `referencias/` | Transversal | Fontes consultadas (fabricantes, lojas, documentação) com data de acesso |
+| 1º | Recepção, Atendimento ao cliente, Protocolo e digitalização | 12 |
+| 2º | Contábil, Fiscal | 22 |
+| 3º | Departamento Pessoal, Legalização/Societário, Consultoria financeira | 16 |
+| 4º | TI e sala de servidores, Diretoria, Administrativo/Financeiro/RH | 10 |
 
-## Como consultar
+Detalhes e quantidades de todo o projeto em [`empresa/numeros-oficiais.md`](empresa/numeros-oficiais.md).
 
-1. Leia `empresa/descricao-da-empresa.md`.
-2. Confira as quantidades em `empresa/numeros-oficiais.md`.
-3. Abra a pasta de cada disciplina; cada uma tem um README com a lista de arquivos.
-4. Arquivos editáveis (`.xlsx`, `.drawio`) ficam junto das versões exportadas (`.png`).
+## Onde está cada parte
+
+| Pasta | Disciplina | Situação em 24/10/2026 |
+|---|---|---|
+| [`arquitetura/`](arquitetura/) | Arquitetura de Computadores | Planilhas prontas (5 perfis, 57 desktops e 3 notebooks, servidor com RAID 5, nobreaks). Preços e links de compra em preenchimento |
+| [`sistemas-operacionais/`](sistemas-operacionais/) | Sistemas Operacionais | A fazer |
+| [`redes/`](redes/) | Redes de Computadores | A fazer |
+| [`iot/`](iot/) | Internet das Coisas | Circuito montado no Tinkercad, testes feitos |
+| [`evidencias/`](evidencias/) | Conferências entre as disciplinas | A fazer |
+| [`referencias/`](referencias/) | Fontes consultadas | Em andamento |
+
+## Decisões principais até agora
+
+- **Prédio único de 4 andares**, em vez de matriz e filiais, porque cada departamento ocupa um andar e a rede fica em um só local.
+- **A mesma placa-mãe em todos os desktops**, para simplificar reposição de peças e instalação do sistema.
+- **Servidor com 3 discos em RAID 5**, porque o modelo escolhido tem 3 baias. Mais um NAS separado para backup.
+- **Monitor de temperatura na sala de servidores**: se o servidor superaquece em época de prazo fiscal, o escritório inteiro para.
 
 ## Internet das Coisas (Tinkercad)
 
-- **Link público do circuito:** `[COLAR AQUI O LINK PÚBLICO DO TINKERCAD]`
-- Descrição, código, circuito e testes em `iot/`.
+- **Link público do circuito:** `[https://www.tinkercad.com/things/5v30qaIHiiZ-circuito-projeto]`
+- Código, circuito e testes em [`iot/`](iot/).
 
-## Status do projeto
+## Como consultar
 
-- [ ] Empresa e números oficiais
-- [ ] Arquitetura de Computadores
-- [ ] Sistemas Operacionais
-- [ ] Redes de Computadores
-- [ ] IoT
-- [ ] Auditoria de coerência
+1. Leia [`empresa/descricao-da-empresa.md`](empresa/descricao-da-empresa.md).
+2. Confira os números em [`empresa/numeros-oficiais.md`](empresa/numeros-oficiais.md).
+3. Abra a pasta de cada disciplina; cada uma tem um README listando os arquivos.
+4. Os arquivos editáveis (`.xlsx`, `.drawio`) ficam junto das versões exportadas (`.png`).
+
+Ferramentas: Excel, Draw.io, Packet Tracer, Tinkercad e GitHub Desktop.
