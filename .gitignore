@@ -1,0 +1,7 @@
+# Regras do projeto: sem PDF entregue, sem Word identificado, sem dados pessoais
+*.pdf
+*.docx
+*.doc
+*.zip
+.DS_Store
+Thumbs.db
