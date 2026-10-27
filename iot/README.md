@@ -1,11 +1,11 @@
 # Internet das Coisas: monitor de temperatura da sala de servidores
 
-- **Link público do Tinkercad:** `[COLAR AQUI]`
+- **Link público do Tinkercad:** [circuito-projeto](https://www.tinkercad.com/things/5v30qaIHiiZ-circuito-projeto)
 
-Arquivos previstos:
+## Arquivos desta pasta
 
-- `descricao-do-projeto.md`
-- `circuito.png`
-- `codigo.ino` (igual ao executado na simulação)
-- `testes/tabela-de-testes.md`
-- `capturas/` (3 capturas: 24 °C, 29 °C e 35 °C, com circuito e Monitor Serial)
+- [`descricao-do-projeto.md`](descricao-do-projeto.md): justificativa, componentes, pinos, lógica e conclusão
+- [`circuito.png`](circuito.png): captura geral do circuito
+- [`codigo.ino`](codigo.ino): código executado na simulação
+- [`testes/tabela-de-testes.md`](testes/tabela-de-testes.md): os três testes
+- [`capturas/`](capturas/): uma captura por teste, com circuito e Monitor Serial

@@ -24,7 +24,7 @@ Detalhes e quantidades de todo o projeto em [`empresa/numeros-oficiais.md`](empr
 | [`arquitetura/`](arquitetura/) | Arquitetura de Computadores | Planilhas prontas (5 perfis, 57 desktops e 3 notebooks, servidor com RAID 5, nobreaks). Preços e links de compra em preenchimento |
 | [`sistemas-operacionais/`](sistemas-operacionais/) | Sistemas Operacionais | A fazer |
 | [`redes/`](redes/) | Redes de Computadores | A fazer |
-| [`iot/`](iot/) | Internet das Coisas | Circuito montado no Tinkercad, testes feitos |
+| [`iot/`](iot/) | Internet das Coisas | Circuito, código e 3 testes concluídos no Tinkercad |
 | [`evidencias/`](evidencias/) | Conferências entre as disciplinas | A fazer |
 | [`referencias/`](referencias/) | Fontes consultadas | Em andamento |
 
@@ -37,7 +37,7 @@ Detalhes e quantidades de todo o projeto em [`empresa/numeros-oficiais.md`](empr
 
 ## Internet das Coisas (Tinkercad)
 
-- **Link público do circuito:** `[https://www.tinkercad.com/things/5v30qaIHiiZ-circuito-projeto]`
+- **Link público do circuito:** [circuito-projeto](https://www.tinkercad.com/things/5v30qaIHiiZ-circuito-projeto)
 - Código, circuito e testes em [`iot/`](iot/).
 
 ## Como consultar
