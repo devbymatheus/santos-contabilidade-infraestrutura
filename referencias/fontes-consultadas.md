@@ -42,3 +42,16 @@ Registrar aqui toda página usada para especificações e preços, com URL e dat
 | SMS — ficha do nobreak Premium 1500Bi/Bi Wi-Fi (29501) | 1800 VA, fator de potência 0,7, senoidal pura, USB/Wi-Fi (texto fornecido pelo anunciante) | (texto da página do produto na Creative Cópias) | 03/11/2026 |
 
 Preços registrados em `arquitetura/inventario-e-orcamento.xlsx`; rever perto da entrega.
+
+## Sistemas Operacionais
+
+| Fonte | Uso | URL | Acesso em |
+|---|---|---|---|
+| Synology — Active Backup for Business, especificações (DSM 7.4) | Suporte a Hyper-V 2025, servidor físico Windows Server 2025 e PC com Windows 11 | https://www.synology.com/en-global/dsm/7.4/software_spec/abb | 03/11/2026 |
+| GlobalSign — SafeNet Drivers | Versões do SafeNet Authentication Client com suporte a Windows 11 e requisito do eToken 5110 (10.8-R8 ou superior) | https://support.globalsign.com/digital-certificates/manage-safeNet-eToken/safenet-drivers | 03/11/2026 |
+| Brother — digitalização para pasta de rede (SMB) | Escaneamento para pasta compartilhada em Windows | https://www.brother.com.ph/en/solutions/scan-to-network-folder-smb123 | 03/11/2026 |
+| Ficha técnica Brother ADS-4700W (revendedor) | Windows 11 e destinos de digitalização FTP, HTTP, PC e SMB | https://shop.aodatacloud.es/wp-content/uploads/datasheet_ads4700wtf1.pdf | 03/11/2026 |
+| Dell — Drivers do PowerEdge T160 (Windows Server 2025 LTSC) | Driver F23GR (PERC 11, inclui H355) e firmware da H355 | https://www.dell.com/support/product-details/en-us/product/perc-h355-frontsas/resources/articles | 03/11/2026 |
+| HP — Software e drivers do LaserJet Pro M428fdw | Drivers para Windows 11 (básico, PCL-6 V4 e Universal Print Driver) | https://support.hp.com | 03/11/2026 |
+
+## Redes de Computadores
