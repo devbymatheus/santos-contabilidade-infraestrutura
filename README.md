@@ -19,9 +19,9 @@ Detalhes e quantidades de todo o projeto em [`empresa/numeros-oficiais.md`](empr
 
 ## Onde está cada parte
 
-| Pasta | Disciplina | Situação em 24/10/2026 |
+| Pasta | Disciplina | Situação em 03/11/2026 |
 |---|---|---|
-| [`arquitetura/`](arquitetura/) | Arquitetura de Computadores | Planilhas prontas (5 perfis, 57 desktops e 3 notebooks, servidor com RAID 5, nobreaks). Preços e links de compra em preenchimento |
+| [`arquitetura/`](arquitetura/) | Arquitetura de Computadores | Concluída: 5 perfis, 57 desktops e 3 notebooks, servidor com RAID 1 e nobreaks. Orçamento com preço, link e data de todos os itens |
 | [`sistemas-operacionais/`](sistemas-operacionais/) | Sistemas Operacionais | A fazer |
 | [`redes/`](redes/) | Redes de Computadores | A fazer |
 | [`iot/`](iot/) | Internet das Coisas | Circuito, código e 3 testes concluídos no Tinkercad |
@@ -32,7 +32,7 @@ Detalhes e quantidades de todo o projeto em [`empresa/numeros-oficiais.md`](empr
 
 - **Prédio único de 4 andares**, em vez de matriz e filiais, porque cada departamento ocupa um andar e a rede fica em um só local.
 - **A mesma placa-mãe em todos os desktops**, para simplificar reposição de peças e instalação do sistema.
-- **Servidor com 3 discos em RAID 5**, porque o modelo escolhido tem 3 baias. Mais um NAS separado para backup.
+- **Servidor com 2 discos de 8 TB em RAID 1**, porque a controladora que acompanha o servidor Dell (PERC H355) não faz RAID 5 e o espelho já entrega os 8 TB necessários. Mais um NAS separado para backup.
 - **Monitor de temperatura na sala de servidores**: se o servidor superaquece em época de prazo fiscal, o escritório inteiro para.
 
 ## Internet das Coisas (Tinkercad)
