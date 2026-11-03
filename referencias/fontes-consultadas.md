@@ -53,5 +53,25 @@ Preços registrados em `arquitetura/inventario-e-orcamento.xlsx`; rever perto da
 | Ficha técnica Brother ADS-4700W (revendedor) | Windows 11 e destinos de digitalização FTP, HTTP, PC e SMB | https://shop.aodatacloud.es/wp-content/uploads/datasheet_ads4700wtf1.pdf | 03/11/2026 |
 | Dell — Drivers do PowerEdge T160 (Windows Server 2025 LTSC) | Driver F23GR (PERC 11, inclui H355) e firmware da H355 | https://www.dell.com/support/product-details/en-us/product/perc-h355-frontsas/resources/articles | 03/11/2026 |
 | HP — Software e drivers do LaserJet Pro M428fdw | Drivers para Windows 11 (básico, PCL-6 V4 e Universal Print Driver) | https://support.hp.com | 03/11/2026 |
+| Magalu Cloud — ferramentas compatíveis (Object Storage) | AWS CLI, Rclone e MGC CLI; não cita Hyper Backup | https://docs.magalu.cloud/docs/storage/object-storage/additional-explanations/compatible-tools | 03/11/2026 |
+| Magalu Cloud — compatibilidade com boto3 | Suporte até a versão 1.35.99 da biblioteca | https://docs.magalu.cloud/docs/storage/object-storage/compatible-tools/boto3-compatibility | 03/11/2026 |
+| Scaleway — Hyper Backup com Object Storage | Passo a passo do Hyper Backup com S3 de servidor personalizado (assinatura v4) | https://www.scaleway.com/en/docs/backup-synology-nas-on-s3-object-storage/ | 03/11/2026 |
+| KaBuM! — Nobreak SMS Premium 1500VA (0029501) | Bateria interna de 12 V e 7 Ah por unidade; saída 1500 VA, FP 0,7 | https://www.kabum.com.br/produto/466299/nobreak-sms-premium-1500va-8-tomadas-de-saida-wifi-bivolt-0029501 | 03/11/2026 |
+| Dicomp — datasheet Intelbras ATTIV 1500 BI | Referência de nobreak 1500 VA com 2 baterias de 12 V e 7 Ah | https://www.dicomp.com.br/downloads/materiais_apoio/datasheet/24224-1.pdf | 03/11/2026 |
 
 ## Redes de Computadores
+
+| Fonte | Uso | URL | Acesso em |
+|---|---|---|---|
+| KaBuM! — TP-Link TL-SG3428MP | Preço, 24 portas PoE+, 384 W, roteamento estático | https://www.kabum.com.br/produto/255380/ | 03/11/2026 |
+| KaBuM! — TP-Link TL-SG3452P | Preço e especificação do switch de 48 portas PoE+ | https://www.kabum.com.br/produto/396759/ | 03/11/2026 |
+| KaBuM! — TP-Link EAP610 | Preço e PoE+ do access point | https://www.kabum.com.br/produto/388006/ | 03/11/2026 |
+| KaBuM! — MikroTik RB5009UG+S+IN | Preço do firewall de borda | https://www.kabum.com.br/produto/374449/ | 03/11/2026 |
+| KaBuM! — Patch panel Intelbras PP624 | Preço do patch panel de 24 portas | https://www.kabum.com.br/produto/538379/ | 03/11/2026 |
+| KaBuM! — Rack Evus EV-DW6406 (6U) | Preço do rack de parede dos andares | https://www.kabum.com.br/produto/581124/ | 03/11/2026 |
+| KaBuM! — Rack Evus EV-DW6412 (12U) | Preço do rack da sala de servidores | https://www.kabum.com.br/produto/683496/ | 03/11/2026 |
+| KaBuM! — Cabo Furukawa Sohoplus Cat6, 305 m | Preço do cabo UTP | https://www.kabum.com.br/produto/196743/ | 03/11/2026 |
+| KaBuM! — Keystone Cat6 fêmea, pacote com 10 | Preço do conector de parede | https://www.kabum.com.br/produto/464568/ | 03/11/2026 |
+| KaBuM! — Patch cord Furukawa Sohoplus Cat6, 1,5 m | Preço do cabo de conexão | https://www.kabum.com.br/produto/217194/ | 03/11/2026 |
+| UFES — Curva ABC de serviços de cabeamento estruturado (base jun/2023) | Estimativa de mão de obra: R$ 100,14 (instalação) + R$ 23,28 (certificação) por ponto | https://comprasecontratacoes.ufes.br/sites/comprasecontratacoes.ufes.br/files/field/anexo/anexo_iii-f_-_curva_abc_de_servicos_cabestr.pdf | 03/11/2026 |
+| Melhor Plano — Internet empresarial | Estimativa de mensalidade: Nio 500 Mbps, R$ 100,00 | https://melhorplano.net/internet-banda-larga/internet-empresarial | 03/11/2026 |
