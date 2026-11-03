@@ -1,0 +1,34 @@
+! sw-2a (2º andar) - Packet Tracer: 2960-24TT
+hostname sw-2a
+vlan 20
+ name ESTACOES
+vlan 50
+ name IMPRESSORAS-IOT
+vlan 60
+ name WIFI-CORP
+vlan 70
+ name WIFI-VISITANTES
+vlan 99
+ name GERENCIA
+interface Vlan99
+ ip address 10.10.99.13 255.255.255.0
+ no shutdown
+ip default-gateway 10.10.99.1
+interface GigabitEthernet0/1
+ description Uplink para SW-CORE
+ switchport mode trunk
+ switchport trunk native vlan 99
+ switchport trunk allowed vlan 20,50,60,70,99
+! No equipamento real este switch tem 48 portas; o Packet Tracer não tem modelo de 48 portas PoE, por isso a topologia usa o 2960-24TT com portas representativas.
+interface range FastEthernet0/1 - 22
+ description Postos (representados por 2 PCs no Packet Tracer)
+ switchport mode access
+ switchport access vlan 20
+interface FastEthernet0/23
+ description PRN-2A
+ switchport mode access
+ switchport access vlan 50
+interface FastEthernet0/24
+ description AP-2A
+ switchport mode access
+ switchport access vlan 60

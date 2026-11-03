@@ -1,0 +1,135 @@
+! SW-CORE (4º andar) - Packet Tracer: 3650-24PS
+hostname SW-CORE
+ip routing
+vlan 10
+ name SERVIDORES
+vlan 20
+ name ESTACOES
+vlan 30
+ name DIRETORIA
+vlan 40
+ name TI
+vlan 50
+ name IMPRESSORAS-IOT
+vlan 60
+ name WIFI-CORP
+vlan 70
+ name WIFI-VISITANTES
+vlan 99
+ name GERENCIA
+!
+interface Vlan10
+ ip address 10.10.10.1 255.255.255.0
+ ip access-group ACL-VLAN10 in
+interface Vlan20
+ ip address 10.10.20.1 255.255.255.0
+ ip helper-address 10.10.10.11
+ ip access-group ACL-VLAN20 in
+interface Vlan30
+ ip address 10.10.30.1 255.255.255.0
+ ip helper-address 10.10.10.11
+ ip access-group ACL-VLAN30 in
+interface Vlan40
+ ip address 10.10.40.1 255.255.255.0
+ ip helper-address 10.10.10.11
+interface Vlan50
+ ip address 10.10.50.1 255.255.255.0
+ ip access-group ACL-VLAN50 in
+interface Vlan60
+ ip address 10.10.60.1 255.255.255.0
+ ip helper-address 10.10.10.11
+ ip access-group ACL-VLAN60 in
+interface Vlan70
+ ip address 10.10.70.1 255.255.255.0
+ ip helper-address 10.10.10.11
+ ip access-group ACL-VLAN70 in
+interface Vlan99
+ ip address 10.10.99.1 255.255.255.0
+!
+! Porta para o firewall (porta roteada)
+interface GigabitEthernet1/0/1
+ description FW-01
+ no switchport
+ ip address 10.10.0.1 255.255.255.252
+ no shutdown
+! Uplinks para os andares (trunks)
+interface range GigabitEthernet1/0/2 - 4
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+ switchport trunk native vlan 99
+ switchport trunk allowed vlan 20,50,60,70,99
+! Servidores e equipamentos da sala
+interface range GigabitEthernet1/0/5 - 7
+ description SRV-HV01 (2 portas de dados) e NAS-BKP01
+ switchport mode access
+ switchport access vlan 10
+interface GigabitEthernet1/0/8
+ description iDRAC do servidor
+ switchport mode access
+ switchport access vlan 40
+interface GigabitEthernet1/0/9
+ description IOT-TEMP-01 (reserva)
+ switchport mode access
+ switchport access vlan 50
+interface GigabitEthernet1/0/10
+ description AP-4A
+ switchport mode access
+ switchport access vlan 60
+interface GigabitEthernet1/0/11
+ description PRN-4A
+ switchport mode access
+ switchport access vlan 50
+interface range GigabitEthernet1/0/12 - 15
+ description Postos de TI
+ switchport mode access
+ switchport access vlan 40
+interface range GigabitEthernet1/0/16 - 18
+ description Notebooks da Diretoria
+ switchport mode access
+ switchport access vlan 30
+interface range GigabitEthernet1/0/19 - 21
+ description Adm/Financeiro/RH
+ switchport mode access
+ switchport access vlan 20
+!
+ip route 0.0.0.0 0.0.0.0 10.10.0.2
+!
+! ACLs (as 18 regras da aba Acesso, em ordem; no equipamento real a parte stateful fica no firewall)
+ip access-list extended ACL-VLAN10
+ permit udp host 10.10.10.11 eq bootps any eq bootps
+ permit udp 10.10.10.0 0.0.0.255 eq domain any
+ permit tcp 10.10.10.0 0.0.0.255 any established
+ permit icmp 10.10.10.0 0.0.0.255 any echo-reply
+ permit tcp host 10.10.10.14 10.10.20.0 0.0.0.255 eq 10050
+ permit ip 10.10.10.0 0.0.0.255 10.10.50.0 0.0.0.255
+ deny ip 10.10.10.0 0.0.0.255 10.10.0.0 0.0.255.255
+ permit ip any any
+ip access-list extended ACL-VLAN20
+ permit udp any any eq bootps
+ permit ip 10.10.20.0 0.0.0.255 10.10.10.0 0.0.0.255
+ deny ip 10.10.20.0 0.0.0.255 10.10.0.0 0.0.255.255
+ permit ip any any
+ip access-list extended ACL-VLAN30
+ permit udp any any eq bootps
+ permit ip 10.10.30.0 0.0.0.255 10.10.10.0 0.0.0.255
+ deny ip 10.10.30.0 0.0.0.255 10.10.0.0 0.0.255.255
+ permit ip any any
+ip access-list extended ACL-VLAN50
+ permit tcp 10.10.50.16 0.0.0.15 host 10.10.10.12 eq 445
+ permit icmp 10.10.50.16 0.0.0.15 host 10.10.10.12 echo
+ permit udp 10.10.50.0 0.0.0.255 any eq domain
+ permit tcp 10.10.50.0 0.0.0.255 any established
+ permit udp 10.10.50.0 0.0.0.255 eq snmp 10.10.10.0 0.0.0.255
+ permit icmp 10.10.50.0 0.0.0.255 any echo-reply
+ deny ip any any
+ip access-list extended ACL-VLAN60
+ permit udp any any eq bootps
+ permit udp any host 10.10.10.11 eq domain
+ permit tcp any host 10.10.10.12 eq 445
+ deny ip any 10.10.0.0 0.0.255.255
+ permit ip any any
+ip access-list extended ACL-VLAN70
+ permit udp any any eq bootps
+ permit udp any host 8.8.8.8 eq domain
+ deny ip any 10.10.0.0 0.0.255.255
+ permit ip any any
