@@ -2,7 +2,7 @@
 
 Projeto individual da disciplina de Infraestrutura Computacional (semestre 2026/2). Planejei a infraestrutura de uma empresa fictícia, a **Santos Contabilidade**: computadores, sistemas operacionais, rede e um protótipo de IoT, todos usando os mesmos números.
 
-> **[Escolhi um escritorio de contabilidade por ter sido parte da minha primeira experiencia de trabalho.]**
+> **[Escolhi um escritório de contabilidade por ter sido parte da minha primeira experiência de trabalho.]**
 
 ## A empresa
 
@@ -22,8 +22,8 @@ Detalhes e quantidades de todo o projeto em [`empresa/numeros-oficiais.md`](empr
 | Pasta | Disciplina | Situação em 03/11/2026 |
 |---|---|---|
 | [`arquitetura/`](arquitetura/) | Arquitetura de Computadores | Concluída: 5 perfis, 57 desktops e 3 notebooks, servidor com RAID 1 e nobreaks. Orçamento com preço, link e data de todos os itens |
-| [`sistemas-operacionais/`](sistemas-operacionais/) | Sistemas Operacionais | A fazer |
-| [`redes/`](redes/) | Redes de Computadores | A fazer |
+| [`sistemas-operacionais/`](sistemas-operacionais/) | Sistemas Operacionais | Concluída, exceto o sistema contábil (aguarda cotação) |
+| [`redes/`](redes/) | Redes de Computadores | Em andamento: VLANs, endereçamento, portas e regras de acesso prontos; faltam preços, plantas e topologia |
 | [`iot/`](iot/) | Internet das Coisas | Circuito, código e 3 testes concluídos no Tinkercad |
 | [`evidencias/`](evidencias/) | Conferências entre as disciplinas | A fazer |
 | [`referencias/`](referencias/) | Fontes consultadas | Em andamento |
