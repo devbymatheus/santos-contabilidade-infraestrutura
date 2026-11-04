@@ -102,6 +102,7 @@ ip access-list extended ACL-VLAN10
  permit icmp 10.10.10.0 0.0.0.255 any echo-reply
  permit tcp host 10.10.10.14 10.10.20.0 0.0.0.255 eq 10050
  permit ip 10.10.10.0 0.0.0.255 10.10.50.0 0.0.0.255
+ permit udp host 10.10.10.14 10.10.99.0 0.0.0.255 eq snmp
  deny ip 10.10.10.0 0.0.0.255 10.10.0.0 0.0.255.255
  permit ip any any
 ip access-list extended ACL-VLAN20
