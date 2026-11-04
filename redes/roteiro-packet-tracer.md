@@ -20,11 +20,11 @@ Arquivo final: `redes/topologia.pkt`. Os endereços e as VLANs vêm de `plano-de
 | PCs de postos | PC | 2 por andar (1º ao 3º) + 3 no 4º (TI, Diretoria e Adm) | Representam os 60 postos; DHCP |
 | PRN-1A a PRN-4A | Printer-PT | 4 | IPs fixos 10.10.50.11 a .14 |
 | SCN-1A | Printer-PT | 1 | Representa os 4 scanners; IP fixo 10.10.50.21 |
-| AP-1A a AP-4A | AccessPoint-PT | 4 | Gerência 10.10.99.21 a .24 não é configurável no AP-PT; documentar no plano |
+| AP-1A a AP-4A | AccessPoint-PT | 4 | Gerência 10.10.99.21 a .24 não é configurável no AP-PT |
 | Notebook Wi-Fi | Laptop-PT | 1 | Rede SANTOS-CORP, VLAN 60 |
 | Celular visitante | Smartphone-PT | 1 | Rede SANTOS-VISITANTES, VLAN 70 |
 
-Para o Wi-Fi de visitantes, ligue um AP extra (AP-VIS) a uma porta do SW-1A em VLAN 70, porque o AccessPoint-PT não separa dois SSID por VLAN.
+O Wi-Fi de visitantes usa um AP extra (AP-VIS), ligado a uma porta do SW-1A em VLAN 70, porque o AccessPoint-PT não separa dois SSID por VLAN.
 
 ## 2. Ligações (cabo cobre direto, exceto quando indicado)
 
@@ -85,9 +85,9 @@ Servidores, impressoras e scanners têm IP fixo (aba Desktop > IP Configuration)
 | 11 | Celular visitante pinga VM-ARQ01 | Falha (regra 17) |
 | 12 | VM-MON01 pinga PC-1A-1 | Falha no ping, pois só o agente Zabbix (porta 10050) é permitido (regra 11) |
 
-Anote cada resultado na tabela e tire uma captura por teste, para a pasta `evidencias/`.
+Cada resultado é registrado na tabela, com uma captura por teste, na pasta `evidencias/`.
 
-## 5. Limitações a declarar no PDF
+## 5. Limitações da simulação
 - O Packet Tracer não tem o MikroTik, os TP-Link nem a ACL stateful; os modelos Cisco os representam. As regras reais ficam no firewall e no switch core.
 - Os 60 postos são representados por 2 a 3 PCs por andar.
 - O switch de 48 portas do 2º andar é representado por um 2960-24TT.
