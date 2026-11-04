@@ -1,7 +1,5 @@
 # Descrição da empresa: Santos Contabilidade
 
-> Proposta inicial: ajustar e confirmar.
-
 - **Nome (fictício):** Santos Contabilidade
 - **Ramo:** serviços contábeis, fiscais e de departamento pessoal para pequenas e médias empresas
 - **Serviços:** escrituração contábil e fiscal, apuração de impostos, folha de pagamento, abertura e alteração de empresas, consultoria financeira

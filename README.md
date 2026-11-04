@@ -22,10 +22,10 @@ Detalhes e quantidades de todo o projeto em [`empresa/numeros-oficiais.md`](empr
 | Pasta | Disciplina | Situação em 03/11/2026 |
 |---|---|---|
 | [`arquitetura/`](arquitetura/) | Arquitetura de Computadores | Concluída: 5 perfis, 57 desktops e 3 notebooks, servidor com RAID 1 e nobreaks. Orçamento com preço, link e data de todos os itens |
-| [`sistemas-operacionais/`](sistemas-operacionais/) | Sistemas Operacionais | Concluída, exceto o sistema contábil (aguarda cotação) |
-| [`redes/`](redes/) | Redes de Computadores | Em andamento: VLANs, endereçamento, portas e regras de acesso prontos; faltam preços, plantas e topologia |
+| [`sistemas-operacionais/`](sistemas-operacionais/) | Sistemas Operacionais | Concluída, exceto o sistema contábil (fornecedor e valor não definidos) |
+| [`redes/`](redes/) | Redes de Computadores | Plano de rede com 8 VLANs, plantas dos 4 andares, topologia, orçamento (2 itens por estimativa de mercado), roteiro e configurações para o Packet Tracer |
 | [`iot/`](iot/) | Internet das Coisas | Circuito, código e 3 testes concluídos no Tinkercad |
-| [`evidencias/`](evidencias/) | Conferências entre as disciplinas | A fazer |
+| [`evidencias/`](evidencias/) | Conferências entre as disciplinas | Custos de gasto único e recorrente das quatro disciplinas e conferência de quantidades |
 | [`referencias/`](referencias/) | Fontes consultadas | Em andamento |
 
 ## Decisões principais até agora
