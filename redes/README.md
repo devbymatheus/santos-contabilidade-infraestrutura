@@ -3,11 +3,14 @@
 Rede do prédio de 4 andares com 60 funcionários, ligada aos mesmos números de Arquitetura e Sistemas Operacionais.
 
 ## Arquivos
-- `plano-de-rede.xlsx`: quantidades, VLANs e endereçamento, endereços fixos, portas por andar, regras de acesso, Wi-Fi, orçamento com preços e lista de verificação.
+- `plano-de-rede.xlsx`: quantidades, VLANs e endereçamento, endereços fixos, portas por andar, regras de acesso, Wi-Fi, orçamento com preços, sequência de implantação e lista de verificação.
 - `plantas.drawio` e `planta-1-andar.png` a `planta-4-andar.png`: plantas dos quatro andares, com setores, postos, pontos de rede, access points, multifuncionais, racks e eletrocalhas (uma página do drawio por andar).
-- `topologia.drawio` e `topologia.png`: diagrama da topologia (editável e exportado).
-- `roteiro-packet-tracer.md`: equipamentos, ligações, DHCP e 12 testes para a simulação.
-- `config/`: comandos do firewall, do switch core e dos switches dos andares.
+- `topologia.pkt` e `topologia-packet-tracer.png`: topologia desenhada no Packet Tracer (editável e exportada). Mostra a parte física (equipamentos e cabos de cada andar) e a parte lógica (VLANs, rede de trânsito, troncos e DHCP).
+
+## Topologia
+- Cada PC da topologia representa os postos do andar (a quantidade está no nome) e o servidor representa as quatro máquinas virtuais.
+- O sensor IOT-TEMP-01 aparece sem cabo porque o modelo do Packet Tracer só tem interface sem fio; no projeto ele fica cabeado na VLAN 50.
+- A topologia não foi configurada nem simulada, porque isso não é exigido na atividade.
 
 ## Decisões
 - Um switch gerenciável PoE+ por andar (24 portas no 1º e 3º, 48 no 2º) e um switch core de 24 portas no 4º andar, na sala de servidores. O core faz o roteamento entre VLANs, a retransmissão de DHCP e as ACLs.
