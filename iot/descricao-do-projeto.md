@@ -43,6 +43,6 @@ Ver `testes/tabela-de-testes.md` e as capturas em `capturas/`.
 
 O protótipo funcionou: nos três testes (normal, atenção e crítico) acendeu somente o LED da faixa correspondente e o Monitor Serial mostrou a temperatura lida, e os três foram aprovados.
 
-A leitura ficou até cerca de 1 °C acima do valor ajustado no sensor. Isso não alterou o resultado dos testes, mas indica que, perto dos limites de 28 °C e 32 °C, a mudança de faixa pode acontecer um pouco antes ou depois do esperado. Em uso real seria necessário calibrar o sensor.
+A leitura ficou até cerca de 1 °C diferente do valor ajustado no sensor (23,7 °C para 24 °C ajustados e 30,1 °C para 29 °C). Isso não alterou o resultado dos testes, mas indica que, perto dos limites de 28 °C e 32 °C, a mudança de faixa pode acontecer um pouco antes ou depois do esperado. Em uso real seria necessário calibrar o sensor.
 
 Para a Santos Contabilidade, o benefício é dar à equipe de TI um aviso visual imediato de aquecimento na sala de servidores, permitindo agir antes de desligamentos ou perda de dados em períodos de fechamento e de prazos fiscais. Como evolução, o aviso poderia ser enviado por e-mail ou mensagem, o que ficou fora do escopo desta atividade.

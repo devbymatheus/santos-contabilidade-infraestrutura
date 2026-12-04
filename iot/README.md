@@ -6,6 +6,6 @@
 
 - [`descricao-do-projeto.md`](descricao-do-projeto.md): justificativa, componentes, pinos, lógica e conclusão
 - [`circuito.png`](circuito.png): captura geral do circuito
-- [`codigo.ino`](codigo.ino): código executado na simulação
+- [`codigo.ino`](codigo.ino): código executado no Tinkercad
 - [`testes/tabela-de-testes.md`](testes/tabela-de-testes.md): os três testes
 - [`capturas/`](capturas/): uma captura por teste, com circuito e Monitor Serial
