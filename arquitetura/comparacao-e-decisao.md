@@ -11,7 +11,7 @@ Critérios: compatibilidade, expansão, consumo, garantia, manutenção e custo.
 | Memória | DDR4, 2 slots, até 64 GB | DDR4, normalmente 4 slots, até 128 GB |
 | Padronização | Mesma placa dos perfis OPE, ADM e TI (peça de reposição única) | Exigiria outra placa e outro soquete no parque |
 | Plataforma | LGA1700 (fim de linha) | AM4 (fim de linha) |
-| Custo | Cotado: i5-12400 R$ 1.099 + placa R$ 765,64 por posto (ver orçamento) | Não cotado |
+| Custo | Cotado: i5-12400 R$ 999,99 + placa R$ 779,99 por posto (ver orçamento, 04/12/2026) | Não cotado |
 
 **Decisão:** opção A. O que pesou foi a padronização: usar a mesma placa-mãe em 57 desktops simplifica reposição, imagem do sistema operacional e suporte da TI de 4 pessoas. As duas plataformas atendem o desempenho exigido pelas aplicações contábeis (6 núcleos, vídeo integrado, dois monitores). Como a opção B não foi cotada, a escolha deve ser revista se uma cotação da B para 30 máquinas for muito menor.
 
