@@ -21,7 +21,7 @@ Detalhes e quantidades de todo o projeto em [`empresa/numeros-oficiais.md`](empr
 
 | Pasta | Disciplina | O que tem |
 |---|---|---|
-| [`empresa/`](empresa/) | Empresa | Descrição da empresa e números usados em todas as disciplinas |
+| [`empresa/`](empresa/) | Empresa | Descrição da empresa, organograma, tabela-mestra com as quantidades por setor e por andar, e números usados em todas as disciplinas |
 | [`arquitetura/`](arquitetura/) | Arquitetura de Computadores | Levantamento por setor, 5 perfis de computador, compatibilidade, servidor com RAID 1, energia e orçamento com preço, link e data de cada item |
 | [`sistemas-operacionais/`](sistemas-operacionais/) | Sistemas Operacionais | Sistemas e versões, serviços, usuários e permissões, segurança, backup, licenças e diagrama de serviços |
 | [`redes/`](redes/) | Redes de Computadores | Plantas dos 4 andares, topologia no Packet Tracer, VLANs, IPv4, Wi-Fi, portas, orçamento e sequência de implantação |
@@ -48,7 +48,7 @@ Desenhada no Packet Tracer: [`redes/topologia-packet-tracer.png`](redes/topologi
 ## Como consultar
 
 1. Leia [`empresa/descricao-da-empresa.md`](empresa/descricao-da-empresa.md).
-2. Confira os números em [`empresa/numeros-oficiais.md`](empresa/numeros-oficiais.md).
+2. Veja o [`organograma`](empresa/organograma.png) e confira os números na [`tabela-mestra.xlsx`](empresa/tabela-mestra.xlsx) e em [`empresa/numeros-oficiais.md`](empresa/numeros-oficiais.md).
 3. Abra a pasta de cada disciplina; cada uma tem um README listando os arquivos.
 4. Os arquivos editáveis (`.xlsx`, `.drawio`, `.pkt`) ficam junto das versões exportadas (`.png`).
 

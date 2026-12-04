@@ -3,8 +3,8 @@
 Rede do prédio de 4 andares com 60 funcionários, ligada aos mesmos números de Arquitetura e Sistemas Operacionais.
 
 ## Arquivos
-- `plano-de-rede.xlsx`: quantidades, VLANs e endereçamento, endereços fixos, portas por andar, regras de acesso, Wi-Fi, orçamento com preços, sequência de implantação e lista de verificação.
-- `plantas.drawio` e `planta-1-andar.png` a `planta-4-andar.png`: plantas dos quatro andares, com setores, postos, pontos de rede, access points, multifuncionais, racks e eletrocalhas (uma página do drawio por andar).
+- `plano-de-rede.xlsx`: quantidades, VLANs e endereçamento (rede, prefixo, máscara, gateway, faixa DHCP e broadcast), endereços fixos, portas por andar, regras de acesso, Wi-Fi, orçamento com preços, sequência de implantação e lista de verificação.
+- `plantas.drawio` e `planta-1-andar.png` a `planta-4-andar.png`: plantas dos quatro andares, com setores, postos, pontos de rede, access points, multifuncionais, racks, eletrocalhas e legenda (uma página do drawio por andar). Cada ponto tem código único: `PT-<andar>-<nº>` nos postos (ex.: PT-1A-01) e `SCN-1A-01` a `SCN-1A-04` nos scanners; multifuncionais, access points e sensor usam os nomes do plano de rede (PRN-1A, AP-1A, IOT-TEMP-01).
 - `topologia.pkt` e `topologia-packet-tracer.png`: topologia desenhada no Packet Tracer (editável e exportada). Mostra a parte física (equipamentos e cabos de cada andar) e a parte lógica (VLANs, rede de trânsito, troncos e DHCP).
 
 ## Topologia
